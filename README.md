@@ -1,1 +1,28 @@
-IyBEZWxldGUgeW91ciBUcnVjayBMZWRnZXIgYWNjb3VudCBvciBkYXRhCgpUcnVjayBMZWRnZXIgaXMgYXBBbmRyb2lkIGFwcCBieSBUdXJrbWVuVHJ1Y2tlci4gWW91IGNhbiByZXF1ZXN0IGRlbGV0aW9uIG9mIHlvdXIgYWNjb3VudCBhbmQgYWxsIGRhdGEgYXNzb2NpYXRlZCB3aXRoIGl0IGF0IGFueSB0aW1lLCB3aXRob3V0IG5lZWRpbmcgdG8gaW5zdGFsbCB0aGUgYXBwLgoKCiMjIEhvdyB0byByZXF1ZXN0IGRlbGV0aW9uCgoxLiBFbWFpbCBkb3ZyYW5vdkBnbWFpbC5jb20gZnJvbSB0aGUgR29vZ2xlIGFjY291bnQgeW91IHVzZSB0byBzaWduIGluIHRvIFRydWNrIExlZGdlci4KMi4gU3ViamVjdCBsaW5lOiBgRGVsZXRlIG15IFRydWNrIExlZGdlciBhY2NvdW50YC4KMy4gU2VuZCBpdC4gVGhlcmUgaXMgbm90aGluZyBlbHNlIHlvdSBuZWVkIHRvIGRvLiBJZiB5b3UgZW1haWwgZnJvbSBhIGRpZmZlcmVudCBhZGRyZXNzLCB3ZSBtYXkgYXNrIG9uZSBjb25maXJtYXRpb24gcXVlc3Rpb24gdG8gbWFrZSBzdXJlIHRoZSByZXF1ZXN0IGlzIGFjdHVhbGx5IHlvdXJzLgoKCiMjIFdoYXQgZ2V0cyBkZWxldGVkCgpXaGVuIHdlIHByb2Nlc3MgeW91ciByZXF1ZXN0LCB3ZSBkZWxldGU6CgotIFlvdXIgcHJvZmlsZSBpbmZvcm1hdGlvbiAobmFtZSwgZW1haWwgYWRkcmVzcywgR29vZ2xlIGFjY291bnQgaWQpCi0gQWxsIG9mIHlvdXIgbGVkZ2VyIGRhdGE6IGxvYWRzLCBzZXR0bGVtZW50cywgZnVlbCBhbmQgSklGVEEgcmVjb3JkcywgZXhwZW5zZXMsIGNvc3QgcGVyIG1pbGUsIERWSVJzIGFuZCBtYWludGVuYW5jZSBlbnRyaWVzCi0gQWxsIHBpY3R1cmVzIG9mIGRvY3VtZW50cyB5b3Ugc2Nhbm5lZCBvciB1cGxvYWRlZCAocmF0ZSBjb25maXJtYXRpb25zLCByZWNlaXB0cykKLSBBbnkgc2V0dGluZ3MgYW5kIHByZWZlcmVuY2VzIHNhdmVkIHRvIHlvdXIgYWNjb3VudAoKRGVsZXRpb24gcmVxdWVzdHMgYXJlIHByb2Nlc3NlZCB3aXRoaW4gMzAgZGF5cy4gV2UgZG8gbm90IGtlZXAgYSBjb3B5IG9mIHlvdXIgcGVyc29uYWwgZGF0YSBhZnRlciB0aGF0LgoKCiMjIFdoYXQgZG9lc24gamV0IGRlbGV0ZWQKClRydWNrIExlZGdlciBkb2VzIG5vdCBzZWxsIG9yIHNoYXJlIHlvdXIgZGF0YSwgc28gdGhlcmUgaXMgbm90aGluZyBlbHNlIG91dCB0aGVyZSB0byByZW1vdmUuIERlbW8gbW9kZSBkYXRhIGlzIHRlbXBvcmFyeSBhbmQgc3RheXMgb25seSBpbiB5b3VyIGFwcCBzZXNzaW9uLCBzbyB0aGVyZSBpcyBub3RoaW5nIG9mIGl0IG9uIG91ciBzZXJ2ZXJzIHRvIGRlbGV0ZS4KCiMjIFF1ZXN0aW9ucwoKRW1haWwgZG92cmFub3ZAZ21haWwuY29tIGFuZCB3ZSB3aWxsIGFuc3dlci4=
+# Delete your Truck Ledger account or data
+
+Truck Ledger is an Android app by TurkmenTrucker. You can request deletion of your account and all data associated with it at any time, without needing to install the app.
+
+## How to request deletion
+
+1. Email dovranov@gmail.com from the Google account you use to sign in to Truck Ledger.
+2. Subject line: `Delete my Truck Ledger account`.
+3. Send it. There is nothing else you need to do. If you email from a different address, we may ask one confirmation question to make sure the request is actually yours.
+
+## What gets deleted
+
+When we process your request, we delete:
+
+- Your profile information (name, email address, Google account id)
+- All of your ledger data: loads, settlements, fuel and IFTA records, expenses, cost per mile, DVIRs and maintenance entries
+- All pictures of documents you scanned or uploaded (rate confirmations, receipts)
+- Any settings and preferences saved to your account
+
+Deletion requests are processed within 30 days. We do not keep a copy of your personal data after that.
+
+## What doesn't get deleted
+
+Truck Ledger does not sell or share your data, so there is nothing else out there to remove. Demo mode data is temporary and stays only in your app session, so there is nothing of it on our servers to delete.
+
+## Questions
+
+Email dovranov@gmail.com and we will answer.
